@@ -1,0 +1,8 @@
+font-family: 'Leckerli One', cursive;
+font-family: 'Pacifico', cursive;
+font-family: 'Sacramento', cursive;
+font-family: 'Work Sans', sans-serif;
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Leckerli+One&family=Pacifico&family=Sacramento&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
