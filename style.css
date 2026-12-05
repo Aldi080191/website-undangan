@@ -188,6 +188,17 @@ color: var(--pink);
 
 .info .direct-map {
     border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+}
+
+@media (max-width: 576px) {
+    .info .direct-map {
+        height: 320px;
+    }
 }
 
 .info .description {
