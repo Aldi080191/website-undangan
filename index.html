@@ -551,13 +551,17 @@
       <script src="script/scriptformintercept.js">
       </script>
 
-      <!--urlparams(optional)-->
-      <!--<script>
+      <!--urlparams: nama tamu personal dari ?to=Nama+Tamu-->
+      <script>
         const urlParams = new URLSearchParams(window.location.search);
-        const nama = urlParams.get('target');
+        const nama = urlParams.get('to');
 
-        const spancontainer = document.querySelector('.varcover h4 span');
-        spancontainer.innerText = target;
-      </script>-->
+        if (nama) {
+          const spancontainer = document.querySelector('.varcover h4 span');
+          if (spancontainer) {
+            spancontainer.innerText = nama;
+          }
+        }
+      </script>
   </body>
 </html>
