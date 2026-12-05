@@ -33,12 +33,40 @@ body {
     left: 0px;
     width: 100%;
     height: 100%;
-    background-image: url(img/coverpelaminan.jpg);
-    /*background-position: -240px -360px;*/ /*disable - no spare scale*/
-    background-repeat: no-repeat;
+    background: linear-gradient(rgba(16, 22, 26, 0.12), rgba(16, 22, 26, 0.38));
+    z-index: 1;
+    pointer-events: none;
+}
+
+/*Slideshow cover elegan: 4 foto memudar bergantian + zoom perlahan (Ken Burns)*/
+.cover-slides {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.cover-slide {
+    position: absolute;
+    inset: 0;
     background-size: cover;
     background-position: center;
-    z-index: -1;
+    background-repeat: no-repeat;
+    opacity: 0;
+    animation: coverFade 24s ease-in-out infinite;
+}
+
+@keyframes coverFade {
+    0% { opacity: 0; transform: scale(1); }
+    5% { opacity: 1; }
+    25% { opacity: 1; }
+    30% { opacity: 0; transform: scale(1.09); }
+    100% { opacity: 0; transform: scale(1.09); }
+}
+
+.varcover main {
+    position: relative;
+    z-index: 2;
 }
 
 .varcover {
