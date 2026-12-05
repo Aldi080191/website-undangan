@@ -109,7 +109,7 @@ font-size: 1.4rem;
 
 /*sect-home*/
 .home {
-    background-image: linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.55)), url(img/bg-pantai-tanjung-tinggi.jpg);
+    background-image: linear-gradient(rgba(255,255,255,0.25), rgba(255,255,255,0.25)), url(img/bg-casual-elegan.jpg);
     background-size: cover;
     background-position: center;
     min-height: 100vh;
@@ -167,6 +167,9 @@ color: var(--pink);
 
 /*sect-info*/
 .info {
+    background-image: linear-gradient(rgba(10,15,18,0.55), rgba(10,15,18,0.55)), url(img/bg-peta-vintage.jpg);
+    background-size: cover;
+    background-position: center;
     background-color: var(--carbon);
     color: white;
     padding-top: 10rem;
