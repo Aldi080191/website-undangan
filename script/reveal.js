@@ -7,6 +7,19 @@ document.addEventListener('DOMContentLoaded', function () {
   var targets = document.querySelectorAll(selector);
   if (!targets.length) return;
 
+  // Foto: galeri, potret mempelai, lingkaran story, QR — animasi zoom-in halus
+  var photoTargets = document.querySelectorAll(
+    '.story-line > li, #gallery img, .home .couple img, .gifts img'
+  );
+  var pgroups = new Map();
+  photoTargets.forEach(function (el) {
+    el.classList.add('reveal', 'reveal-photo');
+    var parent = el.parentElement;
+    var idx = pgroups.get(parent) || 0;
+    pgroups.set(parent, idx + 1);
+    el.style.transitionDelay = Math.min(idx, 4) * 110 + 'ms';
+  });
+
   // Beri jeda berurutan (stagger) untuk elemen yang satu grup/parent
   var groups = new Map();
   targets.forEach(function (el) {
@@ -19,6 +32,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (!('IntersectionObserver' in window)) {
     targets.forEach(function (el) { el.classList.add('visible'); });
+    photoTargets.forEach(function (el) { el.classList.add('visible'); });
     return;
   }
 
@@ -32,4 +46,5 @@ document.addEventListener('DOMContentLoaded', function () {
   }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
 
   targets.forEach(function (el) { io.observe(el); });
+  photoTargets.forEach(function (el) { io.observe(el); });
 });
