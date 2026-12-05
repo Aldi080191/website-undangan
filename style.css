@@ -613,21 +613,13 @@ footer li {
 /*animate keyframes*/
 /*animasi reveal halus saat scroll*/
 .reveal {
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.9s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.9s cubic-bezier(0.22, 0.61, 0.36, 1);
+    opacity: 0 !important;
+    transform: translateY(36px);
+    transition: opacity 1s cubic-bezier(0.22, 0.61, 0.36, 1), transform 1s cubic-bezier(0.22, 0.61, 0.36, 1) !important;
     will-change: opacity, transform;
 }
 
 .reveal.visible {
-    opacity: 1;
+    opacity: 1 !important;
     transform: translateY(0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-    }
 }
