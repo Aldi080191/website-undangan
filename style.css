@@ -736,3 +736,19 @@ footer li {
     50%, 88% { opacity: 1; }
     100% { opacity: 1; }
 }
+
+/*Animasi muncul khusus foto: zoom-in halus dari sedikit mengecil*/
+.reveal-photo {
+    transform: translateY(26px) scale(0.93);
+}
+
+.reveal-photo.visible {
+    transform: translateY(0) scale(1);
+}
+
+/*Layar kecil (HP): animasi foto sedikit lebih cepat agar tetap ringan*/
+@media (max-width: 576px) {
+    .reveal, .reveal-photo {
+        transition-duration: 0.7s !important;
+    }
+}
