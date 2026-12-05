@@ -641,3 +641,37 @@ footer li {
     object-fit: cover;
     width: 100%;
 }
+
+/*Pintasan navigasi selalu terlihat (termasuk di HP, tanpa hamburger)*/
+.localstyle-nav .nav-shortcuts {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .localstyle-nav .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .localstyle-nav .nav-shortcuts {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 0 0.85rem;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .localstyle-nav .nav-shortcuts::-webkit-scrollbar {
+        display: none;
+    }
+
+    .localstyle-nav .nav-shortcuts .nav-link {
+        font-size: 1.05rem;
+        white-space: nowrap;
+        text-align: left;
+        padding: 0.35rem 0.1rem;
+    }
+}
