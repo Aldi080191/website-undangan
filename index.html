@@ -19,7 +19,7 @@
       <!--BSI-->
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-     <link rel="stylesheet" href="style.css?v=6">
+     <link rel="stylesheet" href="style.css?v=7">
      <link rel="stylesheet" href="track-btn.css">
     
   </head>
@@ -34,6 +34,9 @@
             <h1>Aldi & Isti</h1>
             <p>dilaksanakan pada 27 Desember 2026, dalam</p>
             <div class="simply-countdown"></div>
+            <div class="mt-3">
+              <a class="btn btn-outline-light btn-sm save-the-date" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan%20Aldi%20%26%20Isti&dates=20261227T010000Z/20261227T030000Z&details=Akad%20Nikah%20Aldi%20%26%20Isti%2C%20Minggu%2027%20Desember%202026%20pukul%2008.00-10.00%20WIB%2C%20dilanjutkan%20Resepsi%2010.00%20WIB%20-%20selesai.&location=Jl.%20Krio%20Panting%2C%20Dusun%20Air%20Ketul%2C%20Desa%20Payung%2C%20Bangka%20Selatan"><i class="bi bi-calendar-heart"></i> Save the Date</a>
+            </div>
           </div>
         <a href="#home" class="btn btn-lg mt-4" onclick="scrlEnable()">LIHAT UNDANGAN</a>
         </main>
@@ -60,8 +63,10 @@
         <div class="row justify-content-center">
           <div class="col-md-8 text-center">
             <h2 class="mb-3">Weddings</h2>
-            <h3 class="mb-3">Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang</h3>
-            <h3>(QS. Ar-Rum: 21)</h3>
+            <div class="verse-frame">
+              <h3 class="mb-3">Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang</h3>
+              <h3>(QS. Ar-Rum: 21)</h3>
+            </div>
             <h3>akan diselenggarakan pada 27 Desember 2026 di Jl. Krio Panting, Dusun Air Ketul, Desa Payung Bangka Selatan</h3>
             <p>Oleh karena itu, dengan segala hormat, kami bermaksud untuk
               mengundang Bapak/Ibu, Saudara/i untuk hadir pada acara pernikahan kami
@@ -240,32 +245,32 @@
 
         <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center">
           <div class="col mt-3">
-            <a href="img/galleryfiles/pasutri/landscape1.jpg" data-toggle="lightbox" data-caption="Foto 1" data-gallery="sectglywipe">
+            <a class="glightbox" href="img/galleryfiles/pasutri/landscape1.jpg" data-caption="Foto 1" data-gallery="sectglywipe">
               <img src="img/galleryfiles/pasutri/landscape1.jpg" alt="foto 1" class="img-fluid w-100 rounded-2">
             </a>
           </div>
           <div class="col mt-3">
-            <a href="img/galleryfiles/pasutri/landscape2.jpg" data-toggle="lightbox" data-caption="Foto 2" data-gallery="sectglywipe">
+            <a class="glightbox" href="img/galleryfiles/pasutri/landscape2.jpg" data-caption="Foto 2" data-gallery="sectglywipe">
               <img src="img/galleryfiles/pasutri/landscape2.jpg" alt="foto 2" class="img-fluid w-100 rounded-2">
             </a>
           </div>
           <div class="col mt-3">
-            <a href="img/galleryfiles/pasutri/landscape3.jpg" data-toggle="lightbox" data-caption="Foto 3" data-gallery="sectglywipe">
+            <a class="glightbox" href="img/galleryfiles/pasutri/landscape3.jpg" data-caption="Foto 3" data-gallery="sectglywipe">
               <img src="img/galleryfiles/pasutri/landscape3.jpg" alt="foto 3" class="img-fluid w-100 rounded-2">
             </a>
           </div>
           <div class="col mt-3">
-            <a href="img/galleryfiles/pasutri/landscape4.jpg" data-toggle="lightbox" data-caption="Foto 4" data-gallery="sectglywipe">
+            <a class="glightbox" href="img/galleryfiles/pasutri/landscape4.jpg" data-caption="Foto 4" data-gallery="sectglywipe">
               <img src="img/galleryfiles/pasutri/landscape4.jpg" alt="foto 4" class="img-fluid w-100 rounded-2">
             </a>
           </div>
           <div class="col mt-3">
-            <a href="img/galleryfiles/pasutri/potrait-1.jpg?v=2" data-toggle="lightbox" data-caption="Foto 5" data-gallery="sectglywipe">
+            <a class="glightbox" href="img/galleryfiles/pasutri/potrait-1.jpg?v=2" data-caption="Foto 5" data-gallery="sectglywipe">
               <img src="img/galleryfiles/pasutri/potrait-1.jpg?v=2" alt="foto 5" class="img-fluid w-100 rounded-2 gallery-potrait">
             </a>
           </div>
           <div class="col mt-3">
-            <a href="img/galleryfiles/pasutri/potrait-2.jpg?v=2" data-toggle="lightbox" data-caption="Foto 6" data-gallery="sectglywipe">
+            <a class="glightbox" href="img/galleryfiles/pasutri/potrait-2.jpg?v=2" data-caption="Foto 6" data-gallery="sectglywipe">
               <img src="img/galleryfiles/pasutri/potrait-2.jpg?v=2" alt="foto 6" class="img-fluid w-100 rounded-2 gallery-potrait">
             </a>
           </div>
@@ -349,10 +354,12 @@
               <li class="list-group-item">
                 <div class="fw-bold">BRI</div>
                 579301034823531 - AHMAD ALDI
+                <div><button type="button" class="btn btn-sm btn-outline-secondary mt-1 copy-btn" data-copy="579301034823531"><i class="bi bi-clipboard"></i> Salin Nomor</button></div>
               </li>
               <li class="list-group-item">
                 <div class="fw-bold">MANDIRI</div>
                 1690002333844 - NUR ISTIKHOMAH
+                <div><button type="button" class="btn btn-sm btn-outline-secondary mt-1 copy-btn" data-copy="1690002333844"><i class="bi bi-clipboard"></i> Salin Nomor</button></div>
               </li>
               <li class="list-group-item">
                 <div class="fw-bold">BRI - Scan QR</div>
@@ -431,7 +438,9 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.2.0/dist/css/glightbox.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.2.0/dist/js/glightbox.min.js"></script>
+    <script>GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true, zoomable: true });</script>
 
 
     <script>
@@ -452,9 +461,7 @@
       });
 
     </script>
-    <!--important function for hamburger-->
-    <script src="script/hamburger/hamburger.js">
-    </script>
+
     <script>
       function toggleInput() {
         var toggleVisibleSect = document.getElementById("73-65-64-65-72-68-61-6E-61");
@@ -526,13 +533,32 @@
       </script>
 
       <script>
+        document.querySelectorAll('.copy-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var nomor = btn.getAttribute('data-copy');
+            function done() {
+              var old = btn.innerHTML;
+              btn.innerHTML = '<i class="bi bi-check-lg"></i> Tersalin!';
+              setTimeout(function () { btn.innerHTML = old; }, 1800);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(nomor).then(done).catch(function () { fallbackCopy(); });
+            } else { fallbackCopy(); }
+            function fallbackCopy() {
+              var ta = document.createElement('textarea');
+              ta.value = nomor; document.body.appendChild(ta); ta.select();
+              try { document.execCommand('copy'); } catch (e) {}
+              document.body.removeChild(ta); done();
+            }
+          });
+        });
         document.getElementById('giftIconBtn').addEventListener('click', function () {
           var el = document.getElementById('giftAddress');
           el.style.display = (el.style.display === 'none' || el.style.display === '') ? 'block' : 'none';
         });
       </script>
       <script src="script/reveal.js?v=3"></script>
-      <script src="script/scriptformintercept.js">
+      <script src="script/scriptformintercept.js?v=2">
       </script>
 
       <!--urlparams: nama tamu personal dari ?to=Nama+Tamu-->
