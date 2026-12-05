@@ -109,7 +109,7 @@ font-size: 1.4rem;
 
 /*sect-home*/
 .home {
-    background-image: url(img/pattern-bamboo.png);
+    background-image: linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.55)), url(img/bg-pantai-tanjung-tinggi.jpg);
     background-size: cover;
     background-position: center;
     min-height: 100vh;
@@ -608,3 +608,23 @@ footer li {
 }
 
 /*animate keyframes*/
+/*animasi reveal halus saat scroll*/
+.reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.9s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.9s cubic-bezier(0.22, 0.61, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
