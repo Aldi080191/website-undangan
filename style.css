@@ -837,3 +837,69 @@ footer li {
     .cover-frame { inset: 10px; }
     .cover-dots { bottom: 14px; }
 }
+
+/*Countdown elegan: kotak kaca gelap berbingkai emas, angka serif klasik*/
+.simply-countdown {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-family: 'Work Sans', sans-serif;
+}
+
+.simply-countdown > .simply-section {
+    position: relative;
+    width: 78px;
+    height: 78px;
+    padding: 0;
+    margin: 0;
+    float: none;
+    clip-path: none;
+    -webkit-clip-path: none;
+    flex-direction: column;
+    background: rgba(18, 14, 6, 0.48);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    animation: none;
+    -webkit-animation: none;
+}
+
+.simply-countdown > .simply-section::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+.simply-countdown > .simply-section .simply-amount {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1;
+    color: #f7e08b;
+}
+
+.simply-countdown > .simply-section .simply-word {
+    margin-top: 5px;
+    font-size: 0.58rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255, 240, 200, 0.85);
+}
+
+@media (max-width: 576px) {
+    .simply-countdown { gap: 8px; }
+    .simply-countdown > .simply-section {
+        width: 62px;
+        height: 62px;
+        border-radius: 12px;
+    }
+    .simply-countdown > .simply-section::before { border-radius: 9px; }
+    .simply-countdown > .simply-section .simply-amount { font-size: 1.45rem; }
+    .simply-countdown > .simply-section .simply-word { font-size: 0.5rem; letter-spacing: 0.18em; }
+}
