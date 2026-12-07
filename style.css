@@ -1006,3 +1006,10 @@ footer li {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.05); }
 }
+
+/*Merek navigasi: monogram A & I serif emas*/
+.localstyle-nav .navbar-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
