@@ -195,7 +195,7 @@ color: var(--pink);
 
 /*sect-info*/
 .info {
-    background-image: linear-gradient(rgba(10,15,18,0.55), rgba(10,15,18,0.55)), url(img/bg-peta-vintage.jpg);
+    background-image: linear-gradient(rgba(10,15,18,0.55), rgba(10,15,18,0.55)), url(img/bg-peta-bangkabelitung.jpg);
     background-size: cover;
     background-position: center;
     background-color: var(--carbon);
