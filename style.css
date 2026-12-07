@@ -876,7 +876,7 @@ footer li {
 }
 
 .simply-countdown > .simply-section .simply-amount {
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: 'Playfair Display', Georgia, serif;
     font-size: 1.9rem;
     font-weight: 600;
     line-height: 1;
@@ -902,4 +902,107 @@ footer li {
     .simply-countdown > .simply-section::before { border-radius: 9px; }
     .simply-countdown > .simply-section .simply-amount { font-size: 1.45rem; }
     .simply-countdown > .simply-section .simply-word { font-size: 0.5rem; letter-spacing: 0.18em; }
+}
+
+/*Tipografi elegan: judul section serif klasik*/
+.home h2, .info h2, .story h2, .gallery h2, .rsvp h2, .gifts h2 {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    letter-spacing: 0.01em;
+}
+
+/*Monogram A & I di cover: lingkaran emas ganda*/
+.cover-monogram {
+    width: 66px;
+    height: 66px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #f7e08b;
+    border: 1px solid rgba(212, 175, 55, 0.85);
+    outline: 1px solid rgba(212, 175, 55, 0.4);
+    outline-offset: 4px;
+    border-radius: 50%;
+    background: rgba(18, 14, 6, 0.35);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+}
+
+/*Ornamen pembatas emas di atas judul section*/
+.ornamen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 10px;
+}
+
+.ornamen::before, .ornamen::after {
+    content: "";
+    width: 64px;
+    height: 1px;
+}
+
+.ornamen::before { background: linear-gradient(to right, transparent, #c9a227); }
+.ornamen::after { background: linear-gradient(to left, transparent, #c9a227); }
+
+.ornamen i {
+    width: 8px;
+    height: 8px;
+    background: #c9a227;
+    transform: rotate(45deg);
+    box-shadow: 0 0 6px rgba(201, 162, 39, 0.55);
+}
+
+/*Preloader monogram saat undangan dibuka*/
+#preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 4000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: #14100a;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.done {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#preloader .pre-mono {
+    width: 96px;
+    height: 96px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #f7e08b;
+    border: 1px solid rgba(212, 175, 55, 0.85);
+    outline: 1px solid rgba(212, 175, 55, 0.4);
+    outline-offset: 5px;
+    border-radius: 50%;
+    animation: prePulse 1.6s ease-in-out infinite;
+}
+
+#preloader .pre-names {
+    font-family: 'Sacramento', cursive;
+    font-size: 2rem;
+    color: #f3e5bb;
+}
+
+@keyframes prePulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
 }
