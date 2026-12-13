@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="locked">
   <head>
     <meta charset="utf-8">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -19,7 +19,7 @@
       <!--BSI-->
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-     <link rel="stylesheet" href="style.css?v=18">
+     <link rel="stylesheet" href="style.css?v=19">
      <link rel="stylesheet" href="track-btn.css">
     
   </head>
@@ -498,18 +498,12 @@
         let isPlaying = false;
   
         function scrlDisable() {
-          scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-          scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
-  
-          window.onscroll = function () {
-            window.scrollTo(scrollTop, scrollLeft);
-          }
-          
+          rootElement.classList.add('locked');
           rootElement.style.scrollBehavior = 'auto';
         }
   
         function scrlEnable() {
-          window.onscroll = function () {}
+          rootElement.classList.remove('locked');
           rootElement.style.scrollBehavior = 'smooth';
          // localStorage.getItem('opened', 'true');
           playAudio();
