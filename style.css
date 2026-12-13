@@ -1031,3 +1031,11 @@ footer li {
     font-weight: 600;
     letter-spacing: 0.1em;
 }
+
+/*Kartu ucapan RSVP: teks gelap di atas kartu terang*/
+#rsvp-list .card {
+    color: #212529;
+}
+#rsvp-list .card p {
+    color: #333333;
+}
