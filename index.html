@@ -307,7 +307,7 @@
           <div class="col-12">
             <div class="mb-3">
               <label for="nama" class="form-label">Nama Guest</label>
-              <input type="text" class="form-control" id="nama" name="nama">
+              <input type="text" class="form-control" id="nama" name="nama" required>
             </div>
           </div>
           <div class="col-12">
@@ -320,10 +320,10 @@
           <div class="col-12">
             <div class="mb-3">
               <label for="status" class="form-label">Konfirmasi</label>
-              <select name="status" id="status" class="form-select">
-                <option selected>Pilih status</option>
+              <select name="status" id="status" class="form-select" required>
+                <option value="" selected disabled>Pilih status</option>
                 <option value="Hadir">Hadir</option>
-                <option value="Tidak">Tidak Hadir</option>
+                <option value="Tidak Hadir">Tidak Hadir</option>
               </select>
             </div>
           </div>
@@ -576,7 +576,7 @@
       </script>
       <script src="script/bokeh.js?v=1"></script>
     <script src="script/reveal.js?v=4"></script>
-      <script src="script/scriptformintercept.js?v=2">
+      <script src="script/scriptformintercept.js?v=3">
       </script>
 
       <!--urlparams: nama tamu personal dari ?to=Nama+Tamu-->
