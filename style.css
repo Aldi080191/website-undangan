@@ -26,6 +26,22 @@ body {
     min-height: 4000px;
 }
 
+/*Cover terkunci stabil sebelum LIHAT UNDANGAN diklik:
+  tidak bisa digeser/digoyang, tanpa efek getar*/
+html.locked {
+    overflow: hidden;
+    overscroll-behavior: none;
+}
+html.locked body {
+    overflow: hidden;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overscroll-behavior: none;
+    touch-action: none;
+}
+
 .varcover::before{
     content: '';
     position: absolute;
