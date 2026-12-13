@@ -102,7 +102,7 @@ window.addEventListener('load', function () {
   if (RSVP_ENDPOINT) {
     fetch(RSVP_ENDPOINT)
       .then(r => r.json())
-      .then(res => { entries = (res.data || []).map(normalize).filter(Boolean).reverse(); renderList(); })
+      .then(res => { entries = (res.data || []).map(normalize).filter(Boolean); renderList(); })
       .catch(() => { renderList(); });
   } else {
     renderList();
