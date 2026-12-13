@@ -60,44 +60,10 @@ body {
     0% { opacity: 0; transform: scale(1); }
     5% { opacity: 1; }
     25% { opacity: 1; }
-    30% { opacity: 0; transform: scale(1.09); }
-    100% { opacity: 0; transform: scale(1.09); }
+    30% { opacity: 0; transform: scale(1.03); }
+    100% { opacity: 0; transform: scale(1.03); }
 }
 
-/*Di handphone foto cover tampil utuh tanpa terpotong:
-  foto utama contain, sisa ruang diisi versi blur foto yang sama*/
-@media (max-width: 767px) {
-    .cover-slide {
-        animation-name: coverFadeMobile;
-    }
-    .cover-slide::before {
-        content: '';
-        position: absolute;
-        inset: -24px;
-        background-image: inherit;
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        filter: blur(18px) brightness(0.72);
-    }
-    .cover-slide::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        background-image: inherit;
-        background-size: contain;
-        background-position: center;
-        background-repeat: no-repeat;
-    }
-}
-
-@keyframes coverFadeMobile {
-    0% { opacity: 0; transform: scale(1); }
-    5% { opacity: 1; }
-    25% { opacity: 1; }
-    30% { opacity: 0; transform: scale(1.02); }
-    100% { opacity: 0; transform: scale(1.02); }
-}
 
 .varcover main {
     position: relative;
