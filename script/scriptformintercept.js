@@ -44,6 +44,15 @@ window.addEventListener('load', function () {
     return Math.floor(bulan / 12) + ' tahun lalu';
   }
 
+  function normalize(item) {
+    if (!item) return null;
+    const nama = String(item.nama || '').trim();
+    let status = String(item.status || '').trim();
+    if (status === 'Tidak') status = 'Tidak Hadir';
+    if (!nama || (status !== 'Hadir' && status !== 'Tidak Hadir')) return null;
+    return Object.assign({}, item, { nama: nama, status: status });
+  }
+
   function buildCard(item) {
     const card = document.createElement('div');
     card.className = 'card text-bg-light';
@@ -93,7 +102,7 @@ window.addEventListener('load', function () {
   if (RSVP_ENDPOINT) {
     fetch(RSVP_ENDPOINT)
       .then(r => r.json())
-      .then(res => { entries = (res.data || []).slice().reverse(); renderList(); })
+      .then(res => { entries = (res.data || []).map(normalize).filter(Boolean).reverse(); renderList(); })
       .catch(() => { renderList(); });
   } else {
     renderList();
@@ -101,6 +110,7 @@ window.addEventListener('load', function () {
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (!form.reportValidity()) return;
     const data = new FormData(form);
     const item = {
       nama: data.get('nama'),
