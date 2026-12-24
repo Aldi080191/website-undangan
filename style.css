@@ -512,15 +512,6 @@ color: var(--pink);
     color: white;
 }
 
-.zzz {
-    background-color: var(--carbon);
-    color: white;
-}
-
-.zzz span {
-    font-size: 3rem;
-}
-
 footer {
     padding: 3rem;
     background-color: var(--palette5);
